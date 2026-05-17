@@ -1,0 +1,37 @@
+[
+{
+"modelo":"Corolla",
+"description":"Sedan Toyota zero km",
+"imagem":"Corolla.jpg"
+},
+
+{
+"modelo":"Civic",
+"description":"Sedan Honda moderno",
+"imagem":"civic.jpg"
+},
+
+{
+"modelo":"Tracker",
+"description":"SUV Chevrolet",
+"imagem":"tracker.jpg"
+},
+
+{
+"modelo":"Compass",
+"description":"SUV Jeep",
+"imagem":"compass.jpg"
+},
+
+{
+"modelo":"Polo",
+"description":"Volkswagen hatch",
+"imagem":"polo.jpg"
+},
+
+{
+"modelo":"Creta",
+"description":"SUV Hyundai",
+"imagem":"creta.jpg"
+}
+]
